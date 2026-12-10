@@ -1,0 +1,8 @@
+n = int(input())
+t = tuple(map(int, input().split()))
+target = int(input())
+print(t[0], t[-1])
+print(t[1:-1])
+print(t.count(target))
+print(t.index(target) if target in t else -1)
+print(t)

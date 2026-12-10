@@ -1,0 +1,5 @@
+required = set(input().lower().split())
+student = set(input().lower().split())
+print(required.issubset(student))
+print(sorted(required - student))
+print(sorted(student - required))

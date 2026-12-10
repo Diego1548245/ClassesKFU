@@ -1,0 +1,5 @@
+a = set(input().split())
+b = set(input().split())
+c = set(input().split())
+print(sorted(a & b & c))
+print(sorted(a - b - c))

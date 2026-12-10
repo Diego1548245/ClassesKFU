@@ -1,0 +1,5 @@
+x, y, dx, dy = map(int, input().split())
+original_point = (x, y)
+shifted_point = (original_point[0] + dx, original_point[1] + dy)
+print(original_point)
+print(shifted_point)

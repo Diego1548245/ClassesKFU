@@ -1,0 +1,1 @@
+print(f"The product of multiplying 100 by 37 is {100 * 37} ")

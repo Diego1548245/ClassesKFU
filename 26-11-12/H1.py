@@ -1,0 +1,6 @@
+values = (8, 3, 8, 1, 5)
+print("Ends:", values[0], values[-1])
+print("Slice:", values[1:4])
+print("Count:", values.count(8))
+print("Index:", values.index(1))
+print("Unchanged:", values)
